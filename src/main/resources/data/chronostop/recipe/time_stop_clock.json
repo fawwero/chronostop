@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": "minecraft:ender_eye",
+    "S": "minecraft:end_stone",
+    "D": "minecraft:dragon_egg"
+  },
+  "pattern": [
+    "ESE",
+    "SDS",
+    "ESE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chronostop:time_stop_clock"
+  }
+}

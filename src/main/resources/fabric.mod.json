@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "chronostop",
+  "version": "1.1.0",
+  "name": "ChronoStop",
+  "description": "Adds the Time Stop Clock crafted from Eyes of Ender, End Stone, and a Dragon Egg. Right-click to freeze or resume time, with animated vanilla-style dial, custom sound effects, and automatic music pause.",
+  "authors": [
+    "fawwero"
+  ],
+  "license": "MIT",
+  "icon": "assets/chronostop/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.chronostop.ChronoStopMod"
+    ],
+    "client": [
+      "com.chronostop.client.ChronoStopClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "contact": {
+    "homepage": "https://github.com/fawwero/chronostop",
+    "sources": "https://github.com/fawwero/chronostop",
+    "issues": "https://github.com/fawwero/chronostop/issues"
+  }
+}

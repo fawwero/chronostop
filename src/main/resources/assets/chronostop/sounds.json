@@ -1,0 +1,20 @@
+{
+  "time_freeze": {
+    "subtitle": "subtitles.chronostop.time_freeze",
+    "sounds": [
+      {
+        "name": "chronostop:time_freeze",
+        "stream": false
+      }
+    ]
+  },
+  "time_resume": {
+    "subtitle": "subtitles.chronostop.time_resume",
+    "sounds": [
+      {
+        "name": "chronostop:time_resume",
+        "stream": false
+      }
+    ]
+  }
+}

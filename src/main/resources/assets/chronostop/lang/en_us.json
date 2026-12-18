@@ -1,0 +1,7 @@
+{
+  "item.chronostop.time_stop_clock": "Time Stop Clock",
+  "message.chronostop.frozen": "⏸ Time frozen",
+  "message.chronostop.resumed": "▶ Time resumed",
+  "subtitles.chronostop.time_freeze": "Time freezes",
+  "subtitles.chronostop.time_resume": "Time resumes"
+}

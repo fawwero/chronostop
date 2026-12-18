@@ -1,0 +1,7 @@
+{
+  "item.chronostop.time_stop_clock": "Часы Остановки Времени",
+  "message.chronostop.frozen": "⏸ Время остановлено",
+  "message.chronostop.resumed": "▶ Время снова идёт",
+  "subtitles.chronostop.time_freeze": "Время замирает",
+  "subtitles.chronostop.time_resume": "Время возобновляется"
+}
